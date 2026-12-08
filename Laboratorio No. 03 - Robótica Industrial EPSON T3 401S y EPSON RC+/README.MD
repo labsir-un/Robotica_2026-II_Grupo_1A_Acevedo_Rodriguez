@@ -173,40 +173,20 @@ En la pestaña **Jog & Teach** de *Robot Manager*, se despliega el selector **`S
 
 ### 5.1 Funcionalidades principales
 
-- Entorno de desarrollo integrado (IDE) para programación en lenguaje **SPEL+**
-- Simulador 3D integrado para validación de trayectorias, colisiones y tiempos de ciclo
-- **Robot Manager** para operación manual, configuración de Home, herramientas (`Tool`) y marcos locales (`Local`)
-- **Point Manager** para administración de tablas de puntos y configuraciones de brazo (`Lefty` / `Righty`)
-- **I/O Monitor** para lectura y activación en tiempo real de entradas y salidas digitales
-- Integración nativa con sistemas de visión artificial (Vision Guide)
+- 
 
 ### 5.2 Diferencias entre los tipos de trayectorias en EPSON RC+ 7.0
 
-| Instrucción | Tipo de trayectoria | Descripción |
-|---|---|---|
-| **`Go`** | Punto a punto (PTP) | Interpolación articular; todos los ejes inician y terminan juntos a máxima velocidad, describiendo una trayectoria curva en el espacio. |
-| **`Move`** | Interpolación lineal | Desplaza el TCP en línea recta exacta entre el origen y el destino. |
-| **`Jump`** | Ciclo Pick & Place | Sube verticalmente en $J_3$ hasta una altura de seguridad (`LimZ`), se traslada en el plano XY y desciende verticalmente en $J_3$. |
-| **`Arc` / `Arc3`** | Interpolación circular | Describe una trayectoria curva circular pasando por un punto intermedio hacia el punto final. |
+| Instrucción | Descripción |
+|---|---|
+| **`Go`** | |
+| **`Move`** | |
+| **`Jump`** | |
+| **`Arc` / `Arc3`** ||
 
-*(En comparación con **RoboDK** y **RobotStudio**, donde se emplean comandos como `MoveJ`, `MoveL` y `MoveC`, EPSON RC+ 7.0 añade la instrucción `Jump` especializada para ciclos rápidos de Pick & Place en robots SCARA).*
 
 ### 5.3 ¿Qué hace EPSON RC+ 7.0 para mover el manipulador y cómo se comunica?
 
-Una vez escrito el programa en lenguaje **SPEL+**, el entorno compila las instrucciones, resuelve la cinemática inversa de cada punto (calculando los ángulos $J_1, J_2, J_4$ y la altura $J_3$) y envía los comandos al controlador integrado en la base del robot.
-
-```mermaid
-flowchart TD
-    A[Definición de puntos y rutina en SPEL+] --> B[Compilación y verificación de límites/singularidades]
-    B --> C[Cálculo de cinemática inversa y perfiles de trayectoria]
-    C --> D[Transmisión vía USB / Ethernet al controlador]
-    D --> E[Ejecución en tiempo real por los servodrives del T3-401S]
-```
-
-| Aspecto | Detalle |
-|---|---|
-| Tipo de conexión | Cable USB (PC $\leftrightarrow$ Controlador integrado en la base del robot) / Ethernet |
-| Driver / Protocolo | Driver USB propietario de Epson integrado en EPSON RC+ 7.0 |
 
 ---
 
@@ -225,9 +205,9 @@ flowchart TD
 
 ### ¿Qué significa para el equipo cada una de estas herramientas?
 
-* **EPSON RC+ 7.0:** *Redactar breve análisis del equipo sobre su practicidad y conexión directa con hardware real.*
-* **RoboDK:** *Redactar breve análisis del equipo sobre su versatilidad multi-marca e integración con Python.*
-* **RobotStudio:** *Redactar breve análisis del equipo sobre su fidelidad como gemelo digital industrial.*
+* **EPSON RC+ 7.0:** Epson influyó en aprender a programar trayectorias desde una persepctiva un poco menos visual y más numérica
+* **RoboDK:** Abrió la posibilidad de usar herramientas de aplicaciones externas para facilitar muchísimo el trazado de trayectorias, como en su momento fue el trazar los nombres de los integrantes del grupo.
+* **RobotStudio:** Fue la introducción a el campo de programación de manipuladores, ofrecia un interfaz algo compleja pero muy visual que facilitaba rectificar y diseñar las trayectorias,
 
 ---
 
@@ -235,13 +215,7 @@ flowchart TD
 
 ### 7.1 Componentes utilizados
 
-| Componente | Especificación | Función en el sistema |
-|---|---|---|
-| **Ventosa** | Silicona tipo fuelle ($\varnothing$ *XX* mm) | Sujeción suave y hermética sobre la superficie curva del huevo sin fracturarlo. |
-| **Generador de vacío** | Eyector Venturi / Bomba de vacío | Producción de vacío a partir de la línea de aire comprimido. |
-| **Electroválvula** | Solenoide $3/2$ o $5/2$ (24 VDC) | Controlar el flujo neumático mediante la salida digital del controlador EPSON. |
-| **Tubería y racores** | Manguera PU ($\varnothing 4$ / $6$ mm) | Conducción de aire/vacío hacia el efector final. |
-| **Acople mecánico** | Brida impresa en 3D (PLA / PETG) | Fijación mecánica de la ventosa al extremo del eje $J_4$. |
+
 
 ### 7.2 Diagrama esquemático y configuración de E/S digitales
 
@@ -250,18 +224,17 @@ flowchart TD
 | Señal en EPSON RC+ | Terminal / Pin controlador | Dispositivo conectado | Estado / Lógica |
 |---|---|---|---|
 | **`Out 0`** (Salida digital) | *Pin X (ej. Out 0)* | Bobina electroválvula de vacío | `On 0` (24V) activa succión / `Off 0` libera |
-| **`Out 1`** (Salida digital - Opcional) | *Pin Y (ej. Out 1)* | Electroválvula de soplado | `On 1` pulso de liberación rápida |
-| **`In 0`** (Entrada digital - Opcional) | *Pin Z (ej. In 0)* | Vacuostato (Sensor de vacío) | `Sw(0) = On` verifica huevo sujetado |
-
 ---
 
 ## 8. 🔀 Diagrama de flujo de acciones del robot
+Para realizar la trayectoria especificada es necesario calibrar los puntos extremos de la cubeta para poder hacer el mapa de puntos correspondientes a cada posción del caballo dentro del tablero. Una vez calibrados los puntos *Origen*, *PuntoX* y *Punto Y*, se da inicio a la rutina.
 
 ```mermaid
 flowchart TD
-    A([Inicio]) --> B[Energizar motores y configurar LimZ]
-    B --> C[Mover a posición Home]
-    C --> D[Ubicar Huevo 1 y Huevo 2 en extremos opuestos de la cubeta 6x5]
+    A([Inicio]) --> B[Calcular puntos de la trayectoria a para cada huevo]
+    B --> C[Energizar motores]
+    C --> Z[Mover a posición Home]
+    Z --> D[Ubicar Huevo 1 y Huevo 2 en extremos opuestos de la cubeta 6x5]
     D --> E[Seleccionar Huevo A y definir salto válido en L]
     E --> F[Jump a posición actual -> Activar vacío On 0 -> Jump a destino -> Liberar Off 0]
     F --> G[Seleccionar Huevo B y definir salto válido en L]
@@ -276,11 +249,10 @@ flowchart TD
 
 ## 9. 🗺️ Plano de planta
 
-[Plano de planta detallado](Img/Plano_de_planta.pdf)
 
 ![Plano de planta EPSON T3-401S](Img/Planta.png)
 
-*(En el plano se detallan la ubicación del manipulador EPSON T3-401S, su envolvente de trabajo de $400\text{ mm}$, las dimensiones de la cubeta de $6 \times 5$ posiciones y las casillas iniciales de ambos huevos en los extremos).*
+
 
 ---
 
@@ -288,35 +260,45 @@ flowchart TD
 
 ### 10.1 Lógica de trayectoria alternada (Patrón Caballo de Ajedrez 6x5)
 
-Partiendo con dos huevos ubicados en extremos opuestos de la cubeta de **6 filas $\times$ 5 columnas** ($30$ posiciones), la rutina mueve alternadamente un huevo y luego el otro siguiendo exclusivamente saltos en "L" ($\Delta x = \pm 2, \Delta y = \pm 1$ o $\Delta x = \pm 1, \Delta y = \pm 2$), visitando **todas las 30 celdas** sin colisión.
+Partiendo con dos huevos ubicados en extremos opuestos de la cubeta de **6 filas $\times$ 5 columnas** ($30$ posiciones), la rutina mueve alternadamente un huevo y luego el otro siguiendo exclusivamente saltos en "L", visitando **todas las 30 celdas** sin colisión.
 
 ![Secuencia de movimientos caballo 6x5](Img/matriz_caballo.png)
 
 ### 10.2 Fragmento principal en lenguaje SPEL+
 
-    Function main
-        Motor On
-        Power High
-        Speed 50
-        Accel 50, 50
-        
-        Home
-        LimZ -15 ' Altura segura para desplazamientos Jump
-        
-        ' Ejecución de rutina alternada (Caballo de ajedrez 6x5)
-        Call Rutina_Caballo_Alternada
-        
-        Home
-        Motor Off
-    Fend
+    Global Integer gHuevoF(2, 30)
+    Global Integer gHuevoC(2, 30)
 
-    Sub Mover_Huevo(Origen As Integer, Destino As Integer)
-        Jump P(Origen)
-        On 0          ' Activa vacío en gripper neumático
-        Wait 0.3      ' Estabilización de succión
-        Jump P(Destino)
-        Off 0         ' Libera vacío
-        Wait 0.2
+    Function main
+        Integer nPaso
+        GeneraTablero(0, 180)
+        On DO_09
+        If Not PreparaTablero(0.0, 90.0) Then
+            Exit Function
+        EndIf
+        Home
+
+        If Not GuardaRuta(1, 1, 5) Then
+            Exit Function
+        EndIf
+        If Not GuardaRuta(2, 6, 1) Then
+            Exit Function
+        EndIf
+        If Not RutasSinChoque Then
+            Exit Function
+        EndIf
+
+        For nPaso = 1 To 29
+            If Not MueveHuevo(1, nPaso) Then
+                Exit Function
+            EndIf
+            If Not MueveHuevo(2, nPaso) Then
+                Exit Function
+            EndIf
+        Next nPaso
+        On DO_09
+        Home
+        Print "Reto completado: cada huevo recorrio las 30 posiciones."
     Fend
 
 📁 **Código completo y puntos anexos en el repositorio:** [`Main.prg`](src/Main.prg) | [`Points.pts`](src/Points.pts)
@@ -324,8 +306,6 @@ Partiendo con dos huevos ubicados en extremos opuestos de la cubeta de **6 filas
 ---
 
 ## 11. 🎬 Videos
-
-> ⚠️ *Todos los videos presentados comienzan con la introducción oficial del laboratorio **LabSIR** (`Intro LabSIR`).*
 
 | Requerimiento | Video | Enlace |
 |---|---|---|
