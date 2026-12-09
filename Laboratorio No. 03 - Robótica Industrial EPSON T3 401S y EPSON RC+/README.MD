@@ -234,17 +234,58 @@ La conexión se configura en `Setup → PC to Controller Communications`, donde 
 
 ## 7. 🔧 Diseño técnico del gripper neumático por vacío
 
+El efector final sujeta el huevo con una ventosa de fuelle. El vacío se genera con un eyector por efecto Venturi, alimentado con aire comprimido a través de una electroválvula 5/2 monoestable (accionada por solenoide, retorno por muelle) y comandada por la salida digital `DO_09`.
+
 ### 7.1 Componentes utilizados
 
+| Componente | Cantidad | Función |
+|---|:---:|---|
+| Ventosa de fuelle, Ø exterior ≈ 47 mm | 1 | Contacto con el huevo; el fuelle absorbe pequeñas diferencias de altura y amortigua el contacto |
+| Racor de la ventosa, vástago hueco y dos tuercas | 1 juego | Fijan la ventosa al soporte y conducen el vacío |
+| Soporte con abrazadera de Ø16 mm | 1 | Une la ventosa al eje J3/J4 del manipulador |
+| Eyector Venturi | 1 | Genera el vacío a partir del aire comprimido |
+| Electroválvula 5/2 monoestable | 1 | Habilita o corta el aire hacia el eyector |
+| Suministro de aire comprimido con regulación | 1 | Alimentación neumática |
+| Fuente de 24 V DC | 1 | Alimentación de la bobina |
+| Mangueras y racores | — | Conexiones neumáticas |
 
+![Vistas del gripper](Img/gripper_cad.png)
+
+**Geometría del conjunto (tomada del CAD):**
+
+- Dimensiones totales: 112 × 52 × 80,3 mm.
+- La ventosa queda desplazada 68,4 mm en X respecto al eje J4, y su cara de contacto 37,2 mm por debajo de la base del soporte.
+- Por ese desplazamiento se definió la herramienta **`Tool 1`** = (X 68,4; Y −0,5; Z −37,2; U 0), de modo que los puntos programados correspondan al centro de la ventosa.
+
+**Estimación del vacío necesario.** Suponiendo un huevo de 70 g, un factor de seguridad de 4 y un diámetro efectivo de contacto de 20 mm:
+
+$$F = 4 \cdot m \cdot g = 4 \cdot 0{,}070 \cdot 9{,}81 \approx 2{,}75\ \text{N}$$
+
+$$\Delta P = \frac{F}{\pi d^2/4} = \frac{2{,}75}{\pi (0{,}020)^2/4} \approx 8{,}7\ \text{kPa}$$
+
+Basta un vacío moderado, lo que reduce el riesgo de dañar la cáscara.
 
 ### 7.2 Diagrama esquemático y configuración de E/S digitales
 
 ![Esquema neumático y eléctrico del gripper](Img/esquema_gripper.png)
 
-| Señal en EPSON RC+ | Terminal / Pin controlador | Dispositivo conectado | Estado / Lógica |
+| Señal en EPSON RC+ | Terminal del controlador | Dispositivo conectado | Estado / Lógica |
 |---|---|---|---|
-| **`Out 0`** (Salida digital) | *Pin X (ej. Out 0)* | Bobina electroválvula de vacío | `On 0` (24V) activa succión / `Off 0` libera |
+| **`DO_09`** (salida digital, bit 9) | Conector de salidas estándar: pin 15 (Out 9), común en pin 14 | Bobina Y1 de la electroválvula | `Off DO_09`: bobina sin energía, **succión activa** · `On DO_09`: bobina energizada, **succión apagada** |
+
+Según el manual del manipulador, las salidas estándar trabajan entre 12 y 24 V DC, con una corriente típica máxima de 100 mA por salida.
+
+### 7.3 Secuencia de operación
+
+| Etapa | Instrucción | Efecto |
+|---|---|---|
+| Reposo | `On DO_09` | Succión apagada |
+| Aproximación | `Jump P(n) LimZ 0` | La ventosa baja sobre el huevo |
+| Tomar | `Off DO_09` + `Wait 0.5` | Se activa el vacío y se espera a que se establezca |
+| Trasladar | `Jump P(m) LimZ 0` | El huevo se lleva por encima de los demás |
+| Soltar | `On DO_09` + `Wait 0.5` | Se corta el aire y se libera el huevo |
+
+> **Consideración de seguridad:** como la succión corresponde a la posición de reposo de la válvula, si se pierde la señal eléctrica el huevo permanece sujeto mientras haya aire comprimido. Como contrapartida, el programa debe ejecutar `On DO_09` al iniciar y al terminar para no consumir aire en vacío.
 ---
 
 ## 8. 🔀 Diagrama de flujo de acciones del robot
