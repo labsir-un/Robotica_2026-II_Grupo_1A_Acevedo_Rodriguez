@@ -173,20 +173,41 @@ En la pestaña **Jog & Teach** de *Robot Manager*, se despliega el selector **`S
 
 ### 5.1 Funcionalidades principales
 
-- 
+- **Gestión de proyectos:** agrupa programas (`.prg`), puntos (`.pts`) y etiquetas de E/S en un solo proyecto.
+- **Editor y compilador SPEL+:** resaltado de sintaxis, ayuda de escritura y detección de errores al compilar (*Build*).
+- **Robot Manager:** encendido de motores, movimiento manual (*Jog & Teach*), enseñanza de puntos y definición de Tool, Local, Pallet y rangos de trabajo.
+- **Simulador 3D:** permite probar la rutina con un controlador virtual antes de ejecutarla en el robot real.
+- **Monitor de E/S:** visualiza y fuerza entradas y salidas digitales, útil para probar el gripper.
+- **Depuración:** ejecución paso a paso, puntos de interrupción y observación de variables.
+- **Ventanas Run y Command:** ejecución del programa y envío de instrucciones individuales al controlador.
 
 ### 5.2 Diferencias entre los tipos de trayectorias en EPSON RC+ 7.0
 
-| Instrucción | Descripción |
-|---|---|
-| **`Go`** | |
-| **`Move`** | |
-| **`Jump`** | |
-| **`Arc` / `Arc3`** ||
+| Instrucción | Tipo de interpolación | Trayectoria del efector | Uso típico | Ejemplo |
+|---|---|---|---|---|
+| **`Go`** | Punto a punto (articular) | No necesariamente recta; las articulaciones se mueven de forma coordinada hasta el destino | Desplazamientos rápidos sin obstáculos | `Go P1` |
+| **`Move`** | Lineal (cartesiana) | Línea recta entre la posición actual y el destino | Aproximaciones y retiradas precisas, dispensado | `Move P1` |
+| **`Jump`** | Punto a punto en forma de puerta | Sube en Z, se desplaza horizontalmente y baja en Z | Pick & Place, esquivando objetos | `Jump P1 LimZ -10` |
+| **`Arc` / `Arc3`** | Circular | Arco que pasa por un punto intermedio hasta el punto final; `Arc` se usa para arcos en el plano horizontal y `Arc3` en el espacio 3D | Contornos curvos, sellado | `Arc P2, P3` |
 
+La velocidad y aceleración de `Go` y `Jump` se ajustan con `Speed` y `Accel`; las de `Move`, `Arc` y `Arc3` con `SpeedS` y `AccelS`.
+
+En esta práctica `Jump` es la instrucción más conveniente, porque permite trasladar cada huevo por encima de los demás. La altura del salto se controla con `LimZ` y la forma de la trayectoria con `Arch`.
 
 ### 5.3 ¿Qué hace EPSON RC+ 7.0 para mover el manipulador y cómo se comunica?
 
+EPSON RC+ 7.0 es el entorno de desarrollo instalado en el PC. El usuario escribe el programa en SPEL+ y define los puntos; el software lo compila y lo transfiere al controlador, que en el T3-401S está integrado en el propio manipulador. El controlador interpreta las instrucciones, calcula la cinemática y las trayectorias, y controla los servomotores usando la realimentación de los encoders. También gestiona las E/S digitales y las condiciones de seguridad, como el paro de emergencia.
+
+**Comunicación PC – robot**
+
+| Medio | Detalle |
+|---|---|
+| **USB** | Puerto de desarrollo (USB 2.0, conector tipo B en el manipulador). Es la conexión directa entre PC y robot. |
+| **Ethernet** | Puerto LAN del manipulador; requiere configurar direcciones IP compatibles. |
+
+La conexión se configura en `Setup → PC to Controller Communications`, donde se selecciona la conexión y se pulsa `Connect`.
+
+**Secuencia de operación:** conectar el PC → abrir o crear el proyecto → enseñar los puntos → compilar (*Build*) → encender motores (`Motor On`) → ejecutar desde la ventana *Run*.
 
 ---
 
