@@ -312,7 +312,7 @@ flowchart TD
 ## 9. 🗺️ Plano de planta
 
 
-![Plano de planta EPSON T3-401S](Img/plano_de_planta.jpg)
+![Plano de planta EPSON T3-401S](Img/plano_de_planta_page_0001.jpg)
 
 
 
