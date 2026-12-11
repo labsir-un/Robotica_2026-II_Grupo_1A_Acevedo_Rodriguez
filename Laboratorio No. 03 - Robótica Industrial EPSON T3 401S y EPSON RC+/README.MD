@@ -367,13 +367,9 @@ Partiendo con dos huevos ubicados en extremos opuestos de la cubeta de **6 filas
 
 ---
 
-## 11. 🎬 Videos
+## 11. 🎬 Video
 
-| Requerimiento | Video | Enlace |
-|---|---|---|
-| Req. 11 | Video de simulación en EPSON RC+ 7.0 (trayectoria completa 6x5) | [▶️ Ver video](https://youtu.be/enlace-simulacion) |
-| Req. 12 | Evidencia de implementación física en el manipulador EPSON T3-401S | [▶️ Ver video](https://youtu.be/enlace-fisico) |
-| Req. 13 | Video demostrativo del gripper neumático levantando un huevo de manera segura | [▶️ Ver video](https://youtu.be/enlace-gripper) |
+ Video de simulación y Aplicación en Físico en EPSON RC+ 7.0 (trayectoria completa 6x5) | [▶️ Ver video](https://youtu.be/enlace-simulacion) 
 
 ---
 
