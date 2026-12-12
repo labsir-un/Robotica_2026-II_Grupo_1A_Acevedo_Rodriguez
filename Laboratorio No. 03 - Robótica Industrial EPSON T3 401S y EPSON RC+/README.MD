@@ -369,7 +369,7 @@ Partiendo con dos huevos ubicados en extremos opuestos de la cubeta de **6 filas
 
 ## 11. 🎬 Video
 
- Video de simulación y Aplicación en Físico en EPSON RC+ 7.0 (trayectoria completa 6x5) | [▶️ Ver video](https://youtu.be/enlace-simulacion) 
+ Video de simulación y Aplicación en Físico en EPSON RC+ 7.0 (trayectoria completa 6x5) | [▶️ Ver video](https://youtu.be/otdhkCYUcCk) 
 
 ---
 
