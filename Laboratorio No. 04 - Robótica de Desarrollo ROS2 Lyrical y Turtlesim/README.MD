@@ -246,8 +246,6 @@ Enlace pendiente.
 
 ## Referencias y procedencia
 
-El laboratorio adapta el [proyecto base lab4_shared](https://github.com/ArielDcg/lab4_shared) a las iniciales del grupo 1A y sigue la guía del Laboratorio 04 de LabSIR.
-
 1. LabSIR UN. *Intro Linux - Ubuntu 22.04*. Disponible en: https://github.com/labsir-un/ROB_Intro_Linux
 2. LabSIR UN. *Intro ROS 2 Lyrical Luth*. Disponible en: https://github.com/labsir-un/Robotica_2026-II_Instalacion_ROS2_Lyrical_Ubuntu_26.04
 3. LabSIR UN. *Intro Turtlesim con ROS 2 Lyrical Luth*. Disponible en: https://github.com/labsir-un/Robotica_2026-II_Turtlesim_ROS2_Lyrical
