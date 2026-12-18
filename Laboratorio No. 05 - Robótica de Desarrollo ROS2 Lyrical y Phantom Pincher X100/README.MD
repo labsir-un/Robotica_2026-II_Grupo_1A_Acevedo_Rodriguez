@@ -370,15 +370,15 @@ La secuencia dura **50,88 s** de movimiento. Se comprobó el rango para las **1.
 ## Videos
 
 
-| Actividad | Evidencia | Duración total (s) | Enlace |
+| Actividad | Evidencia | Enlace |
 |---|---|---:|---|
-| 4 | Movimiento individual de las cinco articulaciones | 24,50 | [Ver MP4](Videos/04_movimiento_individual.mp4) |
-| 7 | Cinco configuraciones simultáneas | 20,50 | [Ver MP4](Videos/07_movimiento_simultaneo.mp4) |
-| 8 | Movimiento secuencial hasta C2 | 20,50 | [Ver MP4](Videos/08_movimiento_secuencial.mp4) |
-| 13 | Ocho poses, reproducción y parada | 29,50 | [Ver MP4](Videos/13_ensenanza_repeticion.mp4) |
-| 14 | Trazado del triángulo en RViz | 19,50 | [Ver MP4](Videos/14_trazado_triangulo.mp4) |
-| 15 | Coreografía sincronizada con Pedro | 59,54 | [Ver MP4](Videos/15_coreografia_pedro.mp4) |
-|  | Video Canal de LabSir |  | [Ver Video](https://youtu.be/EC_aeRw4TxI) |
+| 4 | Movimiento individual de las cinco articulaciones  | [Ver MP4](Videos/04_movimiento_individual.mp4) |
+| 7 | Cinco configuraciones simultáneas | [Ver MP4](Videos/07_movimiento_simultaneo.mp4) |
+| 8 | Movimiento secuencial hasta C2  | [Ver MP4](Videos/08_movimiento_secuencial.mp4) |
+| 13 | Ocho poses, reproducción y parada  | [Ver MP4](Videos/13_ensenanza_repeticion.mp4) |
+| 14 | Trazado del triángulo en RViz  | [Ver MP4](Videos/14_trazado_triangulo.mp4) |
+| 15 | Coreografía sincronizada con Pedro  | [Ver MP4](Videos/15_coreografia_pedro.mp4) |
+|  | Video Canal de LabSir |  | [Ver Video](https://youtu.be/ZvyxrcE834w) |
 
 ## Conclusiones individuales
 
