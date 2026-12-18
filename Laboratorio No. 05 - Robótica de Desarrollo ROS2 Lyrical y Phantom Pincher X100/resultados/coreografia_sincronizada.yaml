@@ -1,0 +1,207 @@
+title: Pedro · coreografía sincronizada con el MP3 del laboratorio
+song_option: 2
+youtube_url: https://www.youtube.com/watch?v=OCZIzzQpJUw
+bpm: 151.0
+audio_file: ''
+rate_hz: 30
+keyframes:
+- t: 0.0
+  section: Inicio seguro (HOME)
+  interp: hold
+  joints:
+    waist: 0.0
+    shoulder: 0.0
+    elbow: 0.0
+    wrist: 0.0
+    gripper: 0.0
+- t: 2.02
+  section: Intro vocal — Saludo
+  interp: quintic
+  joints:
+    waist: 0.0
+    shoulder: -18.0
+    elbow: 35.0
+    wrist: -18.0
+    gripper: 35.0
+- t: 4.4
+  section: Intro — Mirada izquierda
+  interp: quintic
+  joints:
+    waist: 40.0
+    shoulder: 12.0
+    elbow: 20.0
+    wrist: -25.0
+    gripper: -30.0
+- t: 7.18
+  section: Intro — Mirada derecha
+  interp: quintic
+  joints:
+    waist: -40.0
+    shoulder: 12.0
+    elbow: 20.0
+    wrist: -25.0
+    gripper: 35.0
+- t: 9.57
+  section: Build-up — Tension arriba
+  interp: quintic
+  joints:
+    waist: 0.0
+    shoulder: -35.0
+    elbow: 65.0
+    wrist: -30.0
+    gripper: 50.0
+- t: 12.71
+  section: Acento grave del segundo bloque
+  interp: quintic
+  joints:
+    waist: 55.0
+    shoulder: 22.0
+    elbow: -30.0
+    wrist: 25.0
+    gripper: -45.0
+- t: 13.54
+  section: 'Drop: Pedro!'
+  interp: quintic
+  joints:
+    waist: -55.0
+    shoulder: 22.0
+    elbow: -30.0
+    wrist: 25.0
+    gripper: 45.0
+- t: 15.53
+  section: 'Drop: Pedro, Pe-!'
+  interp: quintic
+  joints:
+    waist: 0.0
+    shoulder: -25.0
+    elbow: 50.0
+    wrist: -25.0
+    gripper: -45.0
+- t: 17.51
+  section: Giro Mapache 1 (Izq)
+  interp: quintic
+  joints:
+    waist: 85.0
+    shoulder: -20.0
+    elbow: 55.0
+    wrist: 25.0
+    gripper: 40.0
+- t: 19.9
+  section: Giro Mapache 2 (Der)
+  interp: quintic
+  joints:
+    waist: -85.0
+    shoulder: -20.0
+    elbow: 55.0
+    wrist: 25.0
+    gripper: -40.0
+- t: 22.69
+  section: Ola de brazo — Subida
+  interp: quintic
+  joints:
+    waist: 0.0
+    shoulder: -32.0
+    elbow: 60.0
+    wrist: -30.0
+    gripper: 45.0
+- t: 25.0
+  section: Ola de brazo — Bajada
+  interp: quintic
+  joints:
+    waist: 0.0
+    shoulder: 32.0
+    elbow: -42.0
+    wrist: 28.0
+    gripper: -45.0
+- t: 27.45
+  section: Estribillo — Paso 1
+  interp: quintic
+  joints:
+    waist: 45.0
+    shoulder: 25.0
+    elbow: 20.0
+    wrist: -20.0
+    gripper: 35.0
+- t: 29.42
+  section: Estribillo — Paso 2
+  interp: quintic
+  joints:
+    waist: -45.0
+    shoulder: 25.0
+    elbow: 20.0
+    wrist: -20.0
+    gripper: -35.0
+- t: 31.42
+  section: Estribillo — Snap centro
+  interp: quintic
+  joints:
+    waist: 0.0
+    shoulder: -22.0
+    elbow: 45.0
+    wrist: -20.0
+    gripper: 50.0
+- t: 34.22
+  section: 'Drop 2: Pedro (Izq)'
+  interp: quintic
+  joints:
+    waist: 70.0
+    shoulder: 15.0
+    elbow: -35.0
+    wrist: 35.0
+    gripper: -45.0
+- t: 36.61
+  section: 'Drop 2: Pedro (Der)'
+  interp: quintic
+  joints:
+    waist: -70.0
+    shoulder: 15.0
+    elbow: -35.0
+    wrist: 35.0
+    gripper: 45.0
+- t: 38.99
+  section: 'Drop 2: Pe-! (Elevacion)'
+  interp: quintic
+  joints:
+    waist: 0.0
+    shoulder: -30.0
+    elbow: 55.0
+    wrist: -25.0
+    gripper: -40.0
+- t: 41.35
+  section: Secuencia rapida — Izquierda
+  interp: quintic
+  joints:
+    waist: 100.0
+    shoulder: 10.0
+    elbow: 30.0
+    wrist: -35.0
+    gripper: 40.0
+- t: 44.45
+  section: Secuencia rapida — Derecha
+  interp: quintic
+  joints:
+    waist: -100.0
+    shoulder: 10.0
+    elbow: 30.0
+    wrist: -35.0
+    gripper: -40.0
+- t: 47.69
+  section: Cierre — Reverencia
+  interp: quintic
+  joints:
+    waist: 0.0
+    shoulder: 30.0
+    elbow: 25.0
+    wrist: -35.0
+    gripper: 30.0
+- t: 50.88
+  section: Final seguro (HOME)
+  interp: quintic
+  joints:
+    waist: 0.0
+    shoulder: 0.0
+    elbow: 0.0
+    wrist: 0.0
+    gripper: 0.0
+fragmento_audio_inicio_s: 42.444
+fragmento_audio_fin_s: 93.324

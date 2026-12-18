@@ -1,0 +1,2 @@
+Figura "triangle": 76 puntos generados, 76 puntos IK validos.
+Grafica guardada en: results/tracing/trazado_triangle.png

@@ -1,0 +1,30 @@
+[
+  {
+    "name": "A=30\u00b0 f=0.25Hz",
+    "amp": 30.0,
+    "freq": 0.25,
+    "max_error_deg": 1.208,
+    "rmse_deg": 0.457
+  },
+  {
+    "name": "A=30\u00b0 f=0.50Hz",
+    "amp": 30.0,
+    "freq": 0.5,
+    "max_error_deg": 2.381,
+    "rmse_deg": 0.846
+  },
+  {
+    "name": "A=60\u00b0 f=0.25Hz",
+    "amp": 60.0,
+    "freq": 0.25,
+    "max_error_deg": 2.416,
+    "rmse_deg": 0.892
+  },
+  {
+    "name": "A=60\u00b0 f=0.50Hz",
+    "amp": 60.0,
+    "freq": 0.5,
+    "max_error_deg": 4.708,
+    "rmse_deg": 1.759
+  }
+]

@@ -1,0 +1,6 @@
+  Base     | max_err= 0.12° | avg_err= +0.00° | home_raw=512
+  Hombro   | max_err= 0.12° | avg_err= -0.03° | home_raw=512
+  Codo     | max_err= 0.12° | avg_err= +0.00° | home_raw=512
+  Muneca   | max_err= 0.12° | avg_err= +0.00° | home_raw=512
+  Pinza    | max_err= 0.09° | avg_err= -0.00° | home_raw=512
+Resultados y graficas de calibracion guardados en: results/calibration

@@ -1,0 +1,867 @@
+{
+  "home": [
+    0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    0.0
+  ],
+  "individual": {
+    "waist": [
+      [
+        -4.985337,
+        -0.0,
+        -0.0,
+        -0.0,
+        0.0
+      ],
+      [
+        4.985337,
+        -0.0,
+        -0.0,
+        -0.0,
+        0.0
+      ],
+      [
+        9.970674,
+        -0.0,
+        -0.0,
+        -0.0,
+        0.0
+      ],
+      [
+        0.0,
+        -0.0,
+        -0.0,
+        -0.0,
+        0.0
+      ]
+    ],
+    "shoulder": [
+      [
+        0.0,
+        -4.985337,
+        -0.0,
+        -0.0,
+        0.0
+      ],
+      [
+        0.0,
+        4.985337,
+        -0.0,
+        -0.0,
+        0.0
+      ],
+      [
+        0.0,
+        9.970674,
+        -0.0,
+        -0.0,
+        0.0
+      ],
+      [
+        0.0,
+        -0.0,
+        -0.0,
+        -0.0,
+        0.0
+      ]
+    ],
+    "elbow": [
+      [
+        0.0,
+        -0.0,
+        -4.985337,
+        -0.0,
+        0.0
+      ],
+      [
+        0.0,
+        -0.0,
+        4.985337,
+        -0.0,
+        0.0
+      ],
+      [
+        0.0,
+        -0.0,
+        9.970674,
+        -0.0,
+        0.0
+      ],
+      [
+        0.0,
+        -0.0,
+        -0.0,
+        -0.0,
+        0.0
+      ]
+    ],
+    "wrist": [
+      [
+        0.0,
+        -0.0,
+        -0.0,
+        -4.985337,
+        0.0
+      ],
+      [
+        0.0,
+        -0.0,
+        -0.0,
+        4.985337,
+        0.0
+      ],
+      [
+        0.0,
+        -0.0,
+        -0.0,
+        9.970674,
+        0.0
+      ],
+      [
+        0.0,
+        -0.0,
+        -0.0,
+        -0.0,
+        0.0
+      ]
+    ],
+    "gripper": [
+      [
+        0.0,
+        -0.0,
+        -0.0,
+        -0.0,
+        -4.985337
+      ],
+      [
+        0.0,
+        -0.0,
+        -0.0,
+        -0.0,
+        4.985337
+      ],
+      [
+        0.0,
+        -0.0,
+        -0.0,
+        -0.0,
+        9.970674
+      ],
+      [
+        0.0,
+        -0.0,
+        -0.0,
+        -0.0,
+        0.0
+      ]
+    ]
+  },
+  "act7": [
+    {
+      "id": 1,
+      "consigna": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "estado": [
+        0.0,
+        -0.0,
+        -0.0,
+        -0.0,
+        0.0
+      ],
+      "tf": [
+        -6.938893903907228e-14,
+        6.938893903907228e-14,
+        336.5000000000001
+      ]
+    },
+    {
+      "id": 2,
+      "consigna": [
+        25.0,
+        25.0,
+        20.0,
+        -20.0,
+        0.0
+      ],
+      "estado": [
+        24.926686,
+        24.926686,
+        19.941349,
+        -19.941349,
+        0.0
+      ],
+      "tf": [
+        133.5984043223038,
+        62.08996351009302,
+        290.47213576603843
+      ]
+    },
+    {
+      "id": 3,
+      "consigna": [
+        -35.0,
+        35.0,
+        -30.0,
+        30.0,
+        0.0
+      ],
+      "estado": [
+        -34.897361,
+        34.897361,
+        -29.912023,
+        29.912023,
+        0.0
+      ],
+      "tf": [
+        92.96097782165117,
+        -64.84411042084847,
+        303.21620468756197
+      ]
+    },
+    {
+      "id": 4,
+      "consigna": [
+        85.0,
+        -20.0,
+        55.0,
+        25.0,
+        0.0
+      ],
+      "estado": [
+        85.043988,
+        -19.941349,
+        55.131965,
+        24.926686,
+        0.0
+      ],
+      "tf": [
+        8.276668562208954,
+        95.44668328536955,
+        270.45137833631577
+      ]
+    },
+    {
+      "id": 5,
+      "consigna": [
+        80.0,
+        -35.0,
+        55.0,
+        -45.0,
+        0.0
+      ],
+      "estado": [
+        80.058651,
+        -34.897361,
+        55.131965,
+        -44.868035,
+        0.0
+      ],
+      "tf": [
+        -9.89484904135092,
+        -56.45434812180565,
+        304.8679431254139
+      ]
+    }
+  ],
+  "ik": [
+    {
+      "reachable": true,
+      "kinematically_reachable": true,
+      "reason": "OK",
+      "solutions": [
+        {
+          "config": "codo_arriba",
+          "q_deg": [
+            0.0,
+            1.61,
+            108.041,
+            -19.651
+          ],
+          "z_elbow_mm": 153.46,
+          "valid": true,
+          "violations": [],
+          "fk_error_mm": 0.0005,
+          "distance_to_current_deg": 109.83
+        },
+        {
+          "config": "codo_abajo",
+          "q_deg": [
+            0.0,
+            109.651,
+            -108.041,
+            88.39
+          ],
+          "z_elbow_mm": 20.54,
+          "valid": false,
+          "violations": [
+            "shoulder: 109.65° fuera de [-96.0°, 96.0°]"
+          ],
+          "fk_error_mm": 0.0005,
+          "distance_to_current_deg": 177.51
+        }
+      ],
+      "valid_solutions": [
+        {
+          "config": "codo_arriba",
+          "q_deg": [
+            0.0,
+            1.61,
+            108.041,
+            -19.651
+          ],
+          "z_elbow_mm": 153.46,
+          "valid": true,
+          "violations": [],
+          "fk_error_mm": 0.0005,
+          "distance_to_current_deg": 109.83
+        }
+      ],
+      "selected": {
+        "config": "codo_arriba",
+        "q_deg": [
+          0.0,
+          1.61,
+          108.041,
+          -19.651
+        ],
+        "z_elbow_mm": 153.46,
+        "valid": true,
+        "violations": [],
+        "fk_error_mm": 0.0005,
+        "distance_to_current_deg": 109.83
+      },
+      "objetivo": [
+        180.0,
+        0.0,
+        120.0,
+        0.0
+      ],
+      "nombre": "Frontal medio",
+      "estado": [
+        0.0,
+        1.466276,
+        107.917889,
+        -19.648094,
+        0.0
+      ],
+      "tf": [
+        179.9049597590137,
+        -1.734723475976807e-14,
+        120.82796381705096
+      ]
+    },
+    {
+      "reachable": true,
+      "kinematically_reachable": true,
+      "reason": "OK",
+      "solutions": [
+        {
+          "config": "codo_arriba",
+          "q_deg": [
+            34.695,
+            -12.797,
+            102.461,
+            15.336
+          ],
+          "z_elbow_mm": 151.03,
+          "valid": true,
+          "violations": [],
+          "fk_error_mm": 0.0008,
+          "distance_to_current_deg": 51.58
+        },
+        {
+          "config": "codo_abajo",
+          "q_deg": [
+            34.695,
+            89.664,
+            -102.461,
+            117.797
+          ],
+          "z_elbow_mm": 54.58,
+          "valid": false,
+          "violations": [
+            "wrist: 117.80° fuera de [-94.0°, 99.0°]"
+          ],
+          "fk_error_mm": 0.0008,
+          "distance_to_current_deg": 268.58
+        }
+      ],
+      "valid_solutions": [
+        {
+          "config": "codo_arriba",
+          "q_deg": [
+            34.695,
+            -12.797,
+            102.461,
+            15.336
+          ],
+          "z_elbow_mm": 151.03,
+          "valid": true,
+          "violations": [],
+          "fk_error_mm": 0.0008,
+          "distance_to_current_deg": 51.58
+        }
+      ],
+      "selected": {
+        "config": "codo_arriba",
+        "q_deg": [
+          34.695,
+          -12.797,
+          102.461,
+          15.336
+        ],
+        "z_elbow_mm": 151.03,
+        "valid": true,
+        "violations": [],
+        "fk_error_mm": 0.0008,
+        "distance_to_current_deg": 51.58
+      },
+      "objetivo": [
+        130.0,
+        90.0,
+        130.0,
+        -15.0
+      ],
+      "nombre": "Lateral izq",
+      "estado": [
+        34.604106,
+        -12.903226,
+        102.346041,
+        15.249267,
+        0.0
+      ],
+      "tf": [
+        130.0871710484803,
+        89.75488647627955,
+        130.77745453461065
+      ]
+    },
+    {
+      "reachable": true,
+      "kinematically_reachable": true,
+      "reason": "OK",
+      "solutions": [
+        {
+          "config": "codo_arriba",
+          "q_deg": [
+            -34.695,
+            -11.701,
+            116.808,
+            -25.107
+          ],
+          "z_elbow_mm": 151.43,
+          "valid": true,
+          "violations": [],
+          "fk_error_mm": 0.0004,
+          "distance_to_current_deg": 81.5
+        },
+        {
+          "config": "codo_abajo",
+          "q_deg": [
+            -34.695,
+            105.107,
+            -116.808,
+            91.701
+          ],
+          "z_elbow_mm": 28.07,
+          "valid": false,
+          "violations": [
+            "shoulder: 105.11° fuera de [-96.0°, 96.0°]"
+          ],
+          "fk_error_mm": 0.0004,
+          "distance_to_current_deg": 269.45
+        }
+      ],
+      "valid_solutions": [
+        {
+          "config": "codo_arriba",
+          "q_deg": [
+            -34.695,
+            -11.701,
+            116.808,
+            -25.107
+          ],
+          "z_elbow_mm": 151.43,
+          "valid": true,
+          "violations": [],
+          "fk_error_mm": 0.0004,
+          "distance_to_current_deg": 81.5
+        }
+      ],
+      "selected": {
+        "config": "codo_arriba",
+        "q_deg": [
+          -34.695,
+          -11.701,
+          116.808,
+          -25.107
+        ],
+        "z_elbow_mm": 151.43,
+        "valid": true,
+        "violations": [],
+        "fk_error_mm": 0.0004,
+        "distance_to_current_deg": 81.5
+      },
+      "objetivo": [
+        130.0,
+        -90.0,
+        140.0,
+        10.0
+      ],
+      "nombre": "Lateral der",
+      "estado": [
+        -34.604106,
+        -11.730205,
+        116.715543,
+        -25.219941,
+        0.0
+      ],
+      "tf": [
+        130.09759488161362,
+        -89.76207849953572,
+        140.53032697904675
+      ]
+    },
+    {
+      "reachable": true,
+      "kinematically_reachable": true,
+      "reason": "OK",
+      "solutions": [
+        {
+          "config": "codo_arriba",
+          "q_deg": [
+            11.31,
+            -1.456,
+            105.666,
+            30.79
+          ],
+          "z_elbow_mm": 153.47,
+          "valid": true,
+          "violations": [],
+          "fk_error_mm": 0.0005,
+          "distance_to_current_deg": 73.98
+        },
+        {
+          "config": "codo_abajo",
+          "q_deg": [
+            11.31,
+            104.21,
+            -105.666,
+            136.456
+          ],
+          "z_elbow_mm": 29.58,
+          "valid": false,
+          "violations": [
+            "shoulder: 104.21° fuera de [-96.0°, 96.0°]",
+            "wrist: 136.46° fuera de [-94.0°, 99.0°]"
+          ],
+          "fk_error_mm": 0.0005,
+          "distance_to_current_deg": 301.9
+        }
+      ],
+      "valid_solutions": [
+        {
+          "config": "codo_arriba",
+          "q_deg": [
+            11.31,
+            -1.456,
+            105.666,
+            30.79
+          ],
+          "z_elbow_mm": 153.47,
+          "valid": true,
+          "violations": [],
+          "fk_error_mm": 0.0005,
+          "distance_to_current_deg": 73.98
+        }
+      ],
+      "selected": {
+        "config": "codo_arriba",
+        "q_deg": [
+          11.31,
+          -1.456,
+          105.666,
+          30.79
+        ],
+        "z_elbow_mm": 153.47,
+        "valid": true,
+        "violations": [],
+        "fk_error_mm": 0.0005,
+        "distance_to_current_deg": 73.98
+      },
+      "objetivo": [
+        150.0,
+        30.0,
+        70.0,
+        -45.0
+      ],
+      "nombre": "Acercamiento bajo",
+      "estado": [
+        11.43695,
+        -1.466276,
+        105.571848,
+        30.791789,
+        0.0
+      ],
+      "tf": [
+        150.06285073856077,
+        30.358701835464675,
+        70.28079000993775
+      ]
+    },
+    {
+      "reachable": true,
+      "kinematically_reachable": true,
+      "reason": "OK",
+      "solutions": [
+        {
+          "config": "codo_arriba",
+          "q_deg": [
+            0.0,
+            -37.96,
+            84.448,
+            -1.488
+          ],
+          "z_elbow_mm": 132.45,
+          "valid": true,
+          "violations": [],
+          "fk_error_mm": 0.0005,
+          "distance_to_current_deg": 54.32
+        },
+        {
+          "config": "codo_abajo",
+          "q_deg": [
+            0.0,
+            46.488,
+            -84.448,
+            82.96
+          ],
+          "z_elbow_mm": 122.51,
+          "valid": true,
+          "violations": [],
+          "fk_error_mm": 0.0005,
+          "distance_to_current_deg": 203.12
+        }
+      ],
+      "valid_solutions": [
+        {
+          "config": "codo_arriba",
+          "q_deg": [
+            0.0,
+            -37.96,
+            84.448,
+            -1.488
+          ],
+          "z_elbow_mm": 132.45,
+          "valid": true,
+          "violations": [],
+          "fk_error_mm": 0.0005,
+          "distance_to_current_deg": 54.32
+        },
+        {
+          "config": "codo_abajo",
+          "q_deg": [
+            0.0,
+            46.488,
+            -84.448,
+            82.96
+          ],
+          "z_elbow_mm": 122.51,
+          "valid": true,
+          "violations": [],
+          "fk_error_mm": 0.0005,
+          "distance_to_current_deg": 203.12
+        }
+      ],
+      "selected": {
+        "config": "codo_arriba",
+        "q_deg": [
+          0.0,
+          -37.96,
+          84.448,
+          -1.488
+        ],
+        "z_elbow_mm": 132.45,
+        "valid": true,
+        "violations": [],
+        "fk_error_mm": 0.0005,
+        "distance_to_current_deg": 54.32
+      },
+      "objetivo": [
+        70.0,
+        0.0,
+        260.0,
+        45.0
+      ],
+      "nombre": "Vertical alto",
+      "estado": [
+        0.0,
+        -37.829912,
+        84.457478,
+        -1.466276,
+        0.0
+      ],
+      "tf": [
+        70.5111667713909,
+        5.551115123125783e-14,
+        259.79596532516496
+      ]
+    },
+    {
+      "reachable": false,
+      "reason": "Punto fuera del espacio de trabajo de la muneca: distancia=348.6 mm > alcance brazo 199.0 mm",
+      "solutions": [],
+      "valid_solutions": [],
+      "selected": null,
+      "objetivo": [
+        400.0,
+        0.0,
+        200.0,
+        0.0
+      ],
+      "nombre": "Fuera de alcance"
+    }
+  ],
+  "poses": [
+    {
+      "t": 0.0,
+      "section": "Home_Inicial",
+      "interp": "quintic",
+      "joints": {
+        "waist": 0.0,
+        "shoulder": -0.0,
+        "elbow": -0.0,
+        "wrist": -0.0,
+        "gripper": 0.0
+      }
+    },
+    {
+      "t": 1.0,
+      "section": "Giro_Izquierda",
+      "interp": "quintic",
+      "joints": {
+        "waist": 44.868035,
+        "shoulder": 19.941349,
+        "elbow": -34.897361,
+        "wrist": 24.926686,
+        "gripper": 0.0
+      }
+    },
+    {
+      "t": 2.0,
+      "section": "Alcance_Frontal",
+      "interp": "quintic",
+      "joints": {
+        "waist": 0.0,
+        "shoulder": 38.123167,
+        "elbow": 31.964809,
+        "wrist": 19.941349,
+        "gripper": 34.897361
+      }
+    },
+    {
+      "t": 3.0,
+      "section": "Pinza_Abierta",
+      "interp": "quintic",
+      "joints": {
+        "waist": -34.897361,
+        "shoulder": 24.926686,
+        "elbow": 39.882698,
+        "wrist": -14.956012,
+        "gripper": 49.853372
+      }
+    },
+    {
+      "t": 4.0,
+      "section": "Inspeccion_Alta",
+      "interp": "quintic",
+      "joints": {
+        "waist": 19.941349,
+        "shoulder": -24.926686,
+        "elbow": 55.131965,
+        "wrist": -29.912023,
+        "gripper": -24.926686
+      }
+    },
+    {
+      "t": 5.0,
+      "section": "Giro_Derecha",
+      "interp": "quintic",
+      "joints": {
+        "waist": -65.102639,
+        "shoulder": 17.888563,
+        "elbow": -29.912023,
+        "wrist": 24.926686,
+        "gripper": 14.956012
+      }
+    },
+    {
+      "t": 6.0,
+      "section": "Recogida_Lateral",
+      "interp": "quintic",
+      "joints": {
+        "waist": 75.073314,
+        "shoulder": 31.964809,
+        "elbow": 34.897361,
+        "wrist": -19.941349,
+        "gripper": -44.868035
+      }
+    },
+    {
+      "t": 7.0,
+      "section": "Retorno_Seguro",
+      "interp": "quintic",
+      "joints": {
+        "waist": 0.0,
+        "shoulder": -0.0,
+        "elbow": -0.0,
+        "wrist": -0.0,
+        "gripper": 0.0
+      }
+    }
+  ],
+  "rechazo": {
+    "mensaje": "Consigna fuera de rango: [999, 0, 0, 0, 0]",
+    "estado": [
+      0.0,
+      -0.0,
+      -0.0,
+      -0.0,
+      0.0
+    ]
+  },
+  "repeticion": {
+    "tiempo_s": 7.101,
+    "estado_final_deg": [
+      0.0,
+      -0.0,
+      -0.0,
+      -0.0,
+      0.0
+    ]
+  },
+  "repeticion_cancelada": {
+    "tiempo_s": 1.567,
+    "estado_final_deg": [
+      23.753666,
+      28.445748,
+      -3.519062,
+      22.580645,
+      16.422287
+    ]
+  },
+  "home_final": [
+    0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    0.0
+  ]
+}

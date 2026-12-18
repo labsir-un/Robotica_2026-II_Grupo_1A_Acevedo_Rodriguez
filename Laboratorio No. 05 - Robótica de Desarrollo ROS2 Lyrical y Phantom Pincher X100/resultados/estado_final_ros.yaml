@@ -1,0 +1,20 @@
+header:
+  stamp:
+    sec: 1797577169
+    nanosec: 591710476
+  frame_id: ''
+name:
+- waist
+- shoulder
+- elbow
+- wrist
+- gripper
+position:
+- 0.0
+- -0.0
+- -0.0
+- -0.0
+- 0.0
+velocity: []
+effort: []
+---

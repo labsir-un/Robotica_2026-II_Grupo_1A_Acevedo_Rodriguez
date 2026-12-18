@@ -1,0 +1,87 @@
+{
+  "geometria_stl": {
+    "STL/baseElementosFijos.stl": {
+      "envolvente_mm": [
+        360.0,
+        554.0,
+        9.0
+      ],
+      "triangulos": 14904
+    },
+    "STL/caseBaseRobot.stl": {
+      "envolvente_mm": [
+        66.0,
+        73.42860412597656,
+        48.0
+      ],
+      "triangulos": 15008
+    },
+    "px100_3_upper_arm.stl": {
+      "envolvente_mm": [
+        44.0,
+        57.25,
+        116.71302008628845
+      ],
+      "triangulos": 568
+    },
+    "px100_4_forearm.stl": {
+      "envolvente_mm": [
+        44.0,
+        114.20442318916321,
+        28.5
+      ],
+      "triangulos": 732
+    },
+    "px100_5_gripper.stl": {
+      "envolvente_mm": [
+        44.0,
+        66.44920516014099,
+        46.69999122619629
+      ],
+      "triangulos": 1946
+    },
+    "px100_8_gripper_finger.stl": {
+      "envolvente_mm": [
+        55.30000114440918,
+        16.04711189121008,
+        29.0
+      ],
+      "triangulos": 444
+    }
+  },
+  "comparacion_c2": {
+    "Simultáneo": {
+      "duracion_s": 6.0,
+      "longitud_tcp_mm": 161.74913937380745,
+      "vel_max_tcp_mm_s": 50.34004983820955
+    },
+    "Secuencial": {
+      "duracion_s": 10.0,
+      "longitud_tcp_mm": 216.28941839669974,
+      "vel_max_tcp_mm_s": 115.51124216378106
+    }
+  },
+  "trazado": {
+    "muestras": 76,
+    "error_max_mm": 0.0030690811894188287
+  },
+  "coreografia": {
+    "valid": true,
+    "duration_s": 51.0,
+    "keyframe_count": 22,
+    "starts_at_home": true,
+    "ends_at_home": true,
+    "all_joints_used": true,
+    "within_limits": true,
+    "joint_ranges_deg": {
+      "waist": 200.0,
+      "shoulder": 67.0,
+      "elbow": 107.0,
+      "wrist": 70.0,
+      "gripper": 95.0
+    },
+    "errors": [],
+    "muestras": 1510,
+    "rate_hz": 30
+  }
+}

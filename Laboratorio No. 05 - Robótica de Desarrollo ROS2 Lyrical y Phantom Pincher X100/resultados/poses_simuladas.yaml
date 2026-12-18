@@ -1,0 +1,75 @@
+title: Ocho poses capturadas de /joint_states
+rate_hz: 30
+keyframes:
+- t: 0
+  section: Home_Inicial
+  interp: quintic
+  joints:
+    waist: 0.0
+    shoulder: -0.0
+    elbow: -0.0
+    wrist: -0.0
+    gripper: 0.0
+- t: 3
+  section: Giro_Izquierda
+  interp: quintic
+  joints:
+    waist: 44.868035
+    shoulder: 19.941349
+    elbow: -34.897361
+    wrist: 24.926686
+    gripper: 0.0
+- t: 6
+  section: Alcance_Frontal
+  interp: quintic
+  joints:
+    waist: 0.0
+    shoulder: 38.123167
+    elbow: 31.964809
+    wrist: 19.941349
+    gripper: 34.897361
+- t: 9
+  section: Pinza_Abierta
+  interp: quintic
+  joints:
+    waist: -34.897361
+    shoulder: 24.926686
+    elbow: 39.882698
+    wrist: -14.956012
+    gripper: 49.853372
+- t: 12
+  section: Inspeccion_Alta
+  interp: quintic
+  joints:
+    waist: 19.941349
+    shoulder: -24.926686
+    elbow: 55.131965
+    wrist: -29.912023
+    gripper: -24.926686
+- t: 15
+  section: Giro_Derecha
+  interp: quintic
+  joints:
+    waist: -65.102639
+    shoulder: 17.888563
+    elbow: -29.912023
+    wrist: 24.926686
+    gripper: 14.956012
+- t: 18
+  section: Recogida_Lateral
+  interp: quintic
+  joints:
+    waist: 75.073314
+    shoulder: 31.964809
+    elbow: 34.897361
+    wrist: -19.941349
+    gripper: -44.868035
+- t: 21
+  section: Retorno_Seguro
+  interp: quintic
+  joints:
+    waist: 0.0
+    shoulder: -0.0
+    elbow: -0.0
+    wrist: -0.0
+    gripper: 0.0

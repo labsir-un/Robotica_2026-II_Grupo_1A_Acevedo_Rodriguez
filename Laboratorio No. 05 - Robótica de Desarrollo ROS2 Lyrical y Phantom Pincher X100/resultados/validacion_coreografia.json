@@ -1,0 +1,21 @@
+{
+  "valid": true,
+  "duration_s": 50.88,
+  "keyframe_count": 22,
+  "starts_at_home": true,
+  "ends_at_home": true,
+  "all_joints_used": true,
+  "within_limits": true,
+  "joint_ranges_deg": {
+    "waist": 200.0,
+    "shoulder": 67.0,
+    "elbow": 107.0,
+    "wrist": 70.0,
+    "gripper": 95.0
+  },
+  "errors": [],
+  "muestras": 1506,
+  "audio_inicio_s": 42.444,
+  "audio_fin_s": 93.324,
+  "bpm_nominal_estimado": 151.0
+}

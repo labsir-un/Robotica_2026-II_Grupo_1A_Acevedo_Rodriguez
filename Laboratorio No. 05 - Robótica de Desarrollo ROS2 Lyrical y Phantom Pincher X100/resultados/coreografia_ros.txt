@@ -1,0 +1,37 @@
+[1/2] Validando requisitos de seguridad y Actividad 15 antes de mover el robot...
+=== Validacion de Coreografia: Pedro, Pedro, Pe- (Opcion 2 — Phantom X100) ===
+  Duracion:        51.00 s (min 45.0 s)
+  Keyframes:       22
+  Inicio/Fin HOME: True / True
+  5 Articulaciones:True | Rangos(deg): {'waist': 200.0, 'shoulder': 67.0, 'elbow': 107.0, 'wrist': 70.0, 'gripper': 95.0}
+  Limites seguros: True
+  [OK] Coreografia valida y lista para ejecucion autonoma.
+
+[2/2] Validacion aprobada. Ejecutando coreografia...
+=== Validacion de Coreografia: Pedro, Pedro, Pe- (Opcion 2 — Phantom X100) ===
+  Duracion:        51.00 s (min 45.0 s)
+  Keyframes:       22
+  Inicio/Fin HOME: True / True
+  5 Articulaciones:True | Rangos(deg): {'waist': 200.0, 'shoulder': 67.0, 'elbow': 107.0, 'wrist': 70.0, 'gripper': 95.0}
+  Limites seguros: True
+  [OK] Coreografia valida y lista para ejecucion autonoma.
+  [ 0.00s] Intro vocal — Saludo
+  [ 2.00s] Intro — Mirada izquierda
+  [ 4.50s] Intro — Mirada derecha
+  [ 7.00s] Build-up — Tension arriba
+  [ 9.50s] Drop: Pedro!
+  [13.50s] Drop: Pedro, Pe-!
+  [15.50s] Giro Mapache 1 (Izq)
+  [17.50s] Giro Mapache 2 (Der)
+  [20.00s] Ola de brazo — Subida
+  [22.50s] Ola de brazo — Bajada
+  [25.00s] Estribillo — Paso 1
+  [27.50s] Estribillo — Paso 2
+  [29.50s] Estribillo — Snap centro
+  [31.50s] Drop 2: Pedro (Izq)
+  [34.00s] Drop 2: Pedro (Der)
+  [36.50s] Drop 2: Pe-! (Elevacion)
+  [39.00s] Secuencia rapida — Izquierda
+  [41.50s] Secuencia rapida — Derecha
+  [44.50s] Cierre — Reverencia
+  [47.50s] Final seguro (HOME)

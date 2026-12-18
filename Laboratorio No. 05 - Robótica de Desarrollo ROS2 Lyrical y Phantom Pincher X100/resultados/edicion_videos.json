@@ -1,0 +1,38 @@
+{
+  "04_movimiento_individual": {
+    "duracion_video_s": 24.5,
+    "introduccion_s": 6.917,
+    "verificacion_intro_error_pixel": 0.484
+  },
+  "07_movimiento_simultaneo": {
+    "duracion_video_s": 20.5,
+    "introduccion_s": 6.917,
+    "verificacion_intro_error_pixel": 0.484
+  },
+  "08_movimiento_secuencial": {
+    "duracion_video_s": 20.5,
+    "introduccion_s": 6.917,
+    "verificacion_intro_error_pixel": 0.484
+  },
+  "13_ensenanza_repeticion": {
+    "duracion_video_s": 29.5,
+    "introduccion_s": 6.917,
+    "verificacion_intro_error_pixel": 0.484
+  },
+  "14_trazado_triangulo": {
+    "duracion_video_s": 19.5,
+    "introduccion_s": 6.917,
+    "verificacion_intro_error_pixel": 0.484
+  },
+  "15_coreografia_pedro": {
+    "duracion_video_s": 59.542,
+    "introduccion_s": 6.917,
+    "inicio_fragmento_en_video_s": 7.311,
+    "fin_fragmento_en_video_s": 58.191,
+    "timestamp_primer_fotograma": 1797578666.353331,
+    "verificacion_intro_error_pixel": 0.484,
+    "inicio_audio_confirmado_s": 7.311,
+    "desfase_audio_exportado_ms": -0.4,
+    "correlacion_audio": 0.99
+  }
+}
