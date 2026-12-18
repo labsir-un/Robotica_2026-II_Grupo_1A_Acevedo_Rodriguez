@@ -1,0 +1,7 @@
+src/.ws/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+install/
+log/

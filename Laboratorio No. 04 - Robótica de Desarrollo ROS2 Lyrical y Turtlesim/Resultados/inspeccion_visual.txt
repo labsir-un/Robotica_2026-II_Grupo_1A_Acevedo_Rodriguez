@@ -1,0 +1,73 @@
+============================================================
+ Inspeccion CLI de ROS 2 - lab4_shared
+============================================================
+--- ros2 node list ---
+/rqt_gui_py_node_262
+/turtle_controller
+/turtle_follower
+/turtlesim
+
+--- ros2 topic list ---
+/parameter_events
+/rosout
+/turtle1/cmd_vel
+/turtle1/color_sensor
+/turtle1/pose
+/turtle2/cmd_vel
+/turtle2/color_sensor
+/turtle2/pose
+
+--- ros2 topic info /turtle1/cmd_vel ---
+Type: geometry_msgs/msg/Twist
+Publisher count: 1
+Subscription count: 1
+
+--- ros2 topic echo /turtle1/pose --once ---
+x: 5.558823585510254
+y: 5.6275739669799805
+theta: -0.05026547610759735
+linear_velocity: 0.0
+angular_velocity: 0.0
+---
+
+--- ros2 service list ---
+/clear
+/kill
+/reset
+/rqt_gui_py_node_262/describe_parameters
+/rqt_gui_py_node_262/get_parameter_types
+/rqt_gui_py_node_262/get_parameters
+/rqt_gui_py_node_262/get_type_description
+/rqt_gui_py_node_262/list_parameters
+/rqt_gui_py_node_262/set_parameters
+/rqt_gui_py_node_262/set_parameters_atomically
+/spawn
+/turtle1/set_pen
+/turtle1/teleport_absolute
+/turtle1/teleport_relative
+/turtle2/set_pen
+/turtle2/teleport_absolute
+/turtle2/teleport_relative
+/turtle_controller/describe_parameters
+/turtle_controller/get_parameter_types
+/turtle_controller/get_parameters
+/turtle_controller/get_type_description
+/turtle_controller/list_parameters
+/turtle_controller/set_parameters
+/turtle_controller/set_parameters_atomically
+/turtle_follower/describe_parameters
+/turtle_follower/get_parameter_types
+/turtle_follower/get_parameters
+/turtle_follower/get_type_description
+/turtle_follower/list_parameters
+/turtle_follower/set_parameters
+/turtle_follower/set_parameters_atomically
+/turtlesim/describe_parameters
+/turtlesim/get_parameter_types
+/turtlesim/get_parameters
+/turtlesim/get_type_description
+/turtlesim/list_parameters
+/turtlesim/set_parameters
+/turtlesim/set_parameters_atomically
+
+[TIP] Para ver el grafo de nodos y topicos visualmente, ejecuta: ./run_inspect.sh graph

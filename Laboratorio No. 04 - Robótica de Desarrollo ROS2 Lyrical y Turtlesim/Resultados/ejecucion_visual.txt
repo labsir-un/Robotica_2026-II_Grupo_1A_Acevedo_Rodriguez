@@ -1,0 +1,74 @@
+[INFO] Iniciando controlador interactivo (/turtle_controller)...
+       Teclas: Flechas (mover) | s (cuadrado) | t (triangulo) | a (auto) | p (lapiz) | r (reset) | q (parar)
+       Letras: L A M (Leonardo) | J M R S (José Manuel) | Salir: x o Ctrl+C
+[INFO] [1797552860.515610370] [turtle_controller]:
+==============================================================
+  CONTROLADOR TURTLESIM — LAB 04 (Leonardo Acevedo Monroy y José Manuel Rodriguez Sandoval)
+==============================================================
+  Control manual (flechas):
+    ↑ / ↓ : Avanzar / Retroceder
+    ← / → : Girar izquierda / Girar derecha
+  Acciones y figuras (minúsculas):
+    s : Dibujar cuadrado
+    t : Dibujar triángulo equilátero
+    r : Reiniciar posición de turtle1 y limpiar lienzo
+    p : Activar / desactivar lápiz
+    a : Trayectoria automática con evasión de bordes
+    q : Detener movimiento inmediatamente
+  Letras personalizadas — iniciales del equipo (MAYÚSCULAS):
+    L, A, M    : Leonardo Acevedo Monroy
+    J, M, R, S : José Manuel Rodriguez Sandoval
+  Salida segura:
+    x o Ctrl+C : Finalizar nodo
+==============================================================
+
+[INFO] [1797552861.448731566] [turtle_controller]: Tortuga detenida (q).
+[INFO] [1797552861.449107908] [turtle_controller]: Reiniciando posición de turtle1 al centro (r).
+[INFO] [1797552862.268778689] [turtle_controller]: Lápiz DESACTIVADO (p).
+[INFO] [1797552862.668743830] [turtle_controller]: Lápiz ACTIVADO (p).
+[INFO] [1797552862.868669857] [turtle_controller]: Dibujando letra personalizada "L".
+[INFO] [1797552868.688828150] [turtle_controller]: Letra completada.
+[INFO] [1797552868.708736736] [turtle_controller]: Lápiz DESACTIVADO (p).
+[INFO] [1797552869.108534241] [turtle_controller]: Lápiz ACTIVADO (p).
+[INFO] [1797552869.308723534] [turtle_controller]: Dibujando letra personalizada "A".
+[INFO] [1797552879.408654156] [turtle_controller]: Letra completada.
+[INFO] [1797552879.468796625] [turtle_controller]: Lápiz DESACTIVADO (p).
+[INFO] [1797552879.868764415] [turtle_controller]: Lápiz ACTIVADO (p).
+[INFO] [1797552880.068638385] [turtle_controller]: Dibujando letra personalizada "M".
+[INFO] [1797552890.248952251] [turtle_controller]: Letra completada.
+[INFO] [1797552890.508990581] [turtle_controller]: Lápiz DESACTIVADO (p).
+[INFO] [1797552890.908748644] [turtle_controller]: Lápiz ACTIVADO (p).
+[INFO] [1797552891.108660523] [turtle_controller]: Dibujando letra personalizada "J".
+[INFO] [1797552901.368766343] [turtle_controller]: Letra completada.
+[INFO] [1797552901.428493119] [turtle_controller]: Lápiz DESACTIVADO (p).
+[INFO] [1797552901.848742494] [turtle_controller]: Lápiz ACTIVADO (p).
+[INFO] [1797552902.049002151] [turtle_controller]: Dibujando letra personalizada "M".
+[INFO] [1797552912.249015229] [turtle_controller]: Letra completada.
+[INFO] [1797552912.288725246] [turtle_controller]: Lápiz DESACTIVADO (p).
+[INFO] [1797552912.688646134] [turtle_controller]: Lápiz ACTIVADO (p).
+[INFO] [1797552912.888696101] [turtle_controller]: Dibujando letra personalizada "R".
+[INFO] [1797552926.389053557] [turtle_controller]: Letra completada.
+[INFO] [1797552926.429073633] [turtle_controller]: Lápiz DESACTIVADO (p).
+[INFO] [1797552926.828724216] [turtle_controller]: Lápiz ACTIVADO (p).
+[INFO] [1797552927.029086659] [turtle_controller]: Dibujando letra personalizada "S".
+[INFO] [1797552940.668811317] [turtle_controller]: Letra completada.
+[INFO] [1797552940.728633072] [turtle_controller]: Lápiz DESACTIVADO (p).
+[INFO] [1797552941.129552675] [turtle_controller]: Lápiz ACTIVADO (p).
+[INFO] [1797552941.728489041] [turtle_controller]: Tortuga detenida (q).
+[INFO] [1797552941.728859205] [turtle_controller]: Reiniciando posición de turtle1 al centro (r).
+[INFO] [1797552942.228583206] [turtle_controller]: Iniciando dibujo de cuadrado (s).
+[INFO] [1797552951.188780181] [turtle_controller]: Figura completada.
+[INFO] [1797552951.428855183] [turtle_controller]: Tortuga detenida (q).
+[INFO] [1797552951.429390374] [turtle_controller]: Reiniciando posición de turtle1 al centro (r).
+[INFO] [1797552951.928540967] [turtle_controller]: Iniciando dibujo de triángulo equilátero (t).
+[INFO] [1797552959.008576758] [turtle_controller]: Figura completada.
+[INFO] [1797552959.208824310] [turtle_controller]: Tortuga detenida (q).
+[INFO] [1797552959.209240650] [turtle_controller]: Reiniciando posición de turtle1 al centro (r).
+[INFO] [1797552964.848643929] [turtle_controller]: Tortuga detenida (q).
+[INFO] [1797552964.848999479] [turtle_controller]: Reiniciando posición de turtle1 al centro (r).
+[INFO] [1797552965.348463289] [turtle_controller]: Trayectoria automática con evasión de bordes activada (a). Presiona "q" para detener.
+[INFO] [1797552976.348722200] [turtle_controller]: Tortuga detenida (q).
+[INFO] [1797552976.728560045] [turtle_controller]: Tortuga detenida (q).
+[INFO] [1797552976.728925299] [turtle_controller]: Reiniciando posición de turtle1 al centro (r).
+[INFO] [1797552981.228509835] [turtle_controller]: Iniciando dibujo de cuadrado (s).
+[INFO] [1797552990.229361798] [turtle_controller]: Figura completada.
