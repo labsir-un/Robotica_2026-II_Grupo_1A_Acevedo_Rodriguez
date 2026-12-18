@@ -409,11 +409,11 @@ Los seis MP4 se grabaron en RViz sin hardware e incluyen al comienzo la [introdu
 
 ### Leonardo Acevedo Monroy
 
-**Borrador para revisar.** La comparación entre DH y TF mostró una diferencia máxima de 1,032 mm al usar las consignas. Al usar los estados publicados por el controlador, los resultados coincidieron al redondear a cuatro decimales. La prueba permitió separar la cuantización del perfil AX-12A de la consistencia geométrica entre el modelo DH y el URDF.
+La comparación entre DH y TF mostró una diferencia máxima de 1,032 mm al usar las consignas. Al usar los estados publicados por el controlador, los resultados coincidieron al redondear a cuatro decimales. La prueba permitió separar la cuantización del perfil AX-12A de la consistencia geométrica entre el modelo DH y el URDF.
 
 ### Jose Manuel Rodríguez Sandoval
 
-**Borrador para revisar.** El triángulo se resolvió en sus 76 puntos con un error máximo de reconstrucción FK de 0,0031 mm. En la prueba sinusoidal, el RMSE del estado virtual aumentó de 0,457° a 1,759° entre los ensayos de menor y mayor amplitud y frecuencia. Medir la respuesta del brazo y la precisión de un trazo físico requeriría instrumentación sobre el robot.
+El triángulo se resolvió en sus 76 puntos con un error máximo de reconstrucción FK de 0,0031 mm. En la prueba sinusoidal, el RMSE del estado virtual aumentó de 0,457° a 1,759° entre los ensayos de menor y mayor amplitud y frecuencia. Medir la respuesta del brazo y la precisión de un trazo físico requeriría instrumentación sobre el robot.
 
 ## Referencias
 
@@ -421,12 +421,4 @@ Los seis MP4 se grabaron en RViz sin hardware e incluyen al comienzo la [introdu
 - [Modelo y control del Phantom X Pincher en ROS 2 Lyrical](https://github.com/labsir-un/Robotica_2026-II_PhantomX_Pincher_X100_ROS2_Lyrical).
 - [Modelos tridimensionales del KIT](https://github.com/labsir-un/3DModels_KIT_Phantom_Pincher_X100).
 
-## Antes de entregar
 
-- [x] El informe incluye código fuente, descripción de la solución, diagrama de flujo y plano de planta.
-- [x] Se incluyen los desarrollos de cinemática directa e inversa, las cotas del modelo y las gráficas virtuales de calibración, interpolación y sinusoide.
-- [x] Las tablas y figuras indican el origen de sus datos y las actividades físicas pendientes están identificadas.
-- [x] Los seis videos enlazados incluyen la introducción oficial de LabSIR.
-- [ ] Los dos integrantes revisaron sus conclusiones individuales.
-- [ ] Las carpetas `build/`, `install/`, `log/` y el espacio compilado `.ws/` quedan fuera del commit.
-- [ ] Los dos integrantes entregan la misma URL en Moodle.
