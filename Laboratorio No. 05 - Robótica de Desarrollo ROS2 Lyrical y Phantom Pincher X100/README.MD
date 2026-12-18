@@ -392,7 +392,6 @@ El triángulo se resolvió en sus 76 puntos con un error máximo de reconstrucci
 ## Referencias
 
 - LabSIR, *Laboratorio No. 05 · Phantom X Pincher X100, ROS 2 Lyrical Luth y RViz*. Enunciado del curso de Robótica 2026-II.
-- [Repositorio base Lab5](https://github.com/ArielDcg/Lab5). Revisión usada: `fb3ac7c`.
 - [Modelo y control del Phantom X Pincher en ROS 2 Lyrical](https://github.com/labsir-un/Robotica_2026-II_PhantomX_Pincher_X100_ROS2_Lyrical).
 - [Modelos tridimensionales del KIT](https://github.com/labsir-un/3DModels_KIT_Phantom_Pincher_X100).
 
