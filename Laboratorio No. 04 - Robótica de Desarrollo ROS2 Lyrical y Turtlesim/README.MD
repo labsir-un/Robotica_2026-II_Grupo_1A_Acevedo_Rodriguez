@@ -242,7 +242,7 @@ La documentación de ROS 2 y los ejemplos que comparte su comunidad facilitan el
 
 ## Video explicativo
 
-Enlace pendiente.
+https://youtu.be/lkQ9WbMt-0c
 
 ## Referencias y procedencia
 
