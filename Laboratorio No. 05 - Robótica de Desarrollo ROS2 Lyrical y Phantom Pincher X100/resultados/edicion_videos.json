@@ -1,38 +1,88 @@
 {
-  "04_movimiento_individual": {
-    "duracion_video_s": 24.5,
-    "introduccion_s": 6.917,
-    "verificacion_intro_error_pixel": 0.484
+  "duracion_intro_s": 6.916666666666667,
+  "fps": 24,
+  "clips": {
+    "04_movimiento_individual": {
+      "duracion_video_s": 17.583333333333332,
+      "introduccion_s": 0
+    },
+    "07_movimiento_simultaneo": {
+      "duracion_video_s": 13.583333333333334,
+      "introduccion_s": 0
+    },
+    "08_movimiento_secuencial": {
+      "duracion_video_s": 13.583333333333334,
+      "introduccion_s": 0
+    },
+    "13_ensenanza_repeticion": {
+      "duracion_video_s": 22.583333333333332,
+      "introduccion_s": 0
+    },
+    "14_trazado_triangulo": {
+      "duracion_video_s": 12.583333333333334,
+      "introduccion_s": 0
+    },
+    "15_coreografia_pedro": {
+      "duracion_video_s": 52.625,
+      "introduccion_s": 0,
+      "inicio_audio_confirmado_s": 0.394,
+      "fin_fragmento_en_video_s": 51.274,
+      "desfase_audio_exportado_ms": -0.4,
+      "correlacion_audio": 0.995
+    }
   },
-  "07_movimiento_simultaneo": {
-    "duracion_video_s": 20.5,
-    "introduccion_s": 6.917,
-    "verificacion_intro_error_pixel": 0.484
-  },
-  "08_movimiento_secuencial": {
-    "duracion_video_s": 20.5,
-    "introduccion_s": 6.917,
-    "verificacion_intro_error_pixel": 0.484
-  },
-  "13_ensenanza_repeticion": {
-    "duracion_video_s": 29.5,
-    "introduccion_s": 6.917,
-    "verificacion_intro_error_pixel": 0.484
-  },
-  "14_trazado_triangulo": {
-    "duracion_video_s": 19.5,
-    "introduccion_s": 6.917,
-    "verificacion_intro_error_pixel": 0.484
-  },
-  "15_coreografia_pedro": {
-    "duracion_video_s": 59.542,
-    "introduccion_s": 6.917,
-    "inicio_fragmento_en_video_s": 7.311,
-    "fin_fragmento_en_video_s": 58.191,
-    "timestamp_primer_fotograma": 1797578666.353331,
-    "verificacion_intro_error_pixel": 0.484,
-    "inicio_audio_confirmado_s": 7.311,
-    "desfase_audio_exportado_ms": -0.4,
-    "correlacion_audio": 0.99
+  "compilado": {
+    "duracion_video_s": 139.45833333333334,
+    "introduccion_s": 6.916666666666667,
+    "capitulos": [
+      {
+        "id": "intro",
+        "titulo": "Introducción LabSIR",
+        "inicio_s": 0.0,
+        "fin_s": 6.916666666666667
+      },
+      {
+        "id": "04_movimiento_individual",
+        "titulo": "Actividad 4 · Movimiento individual",
+        "inicio_s": 6.916666666666667,
+        "fin_s": 24.5
+      },
+      {
+        "id": "07_movimiento_simultaneo",
+        "titulo": "Actividad 7 · Movimiento simultáneo",
+        "inicio_s": 24.5,
+        "fin_s": 38.083333333333336
+      },
+      {
+        "id": "08_movimiento_secuencial",
+        "titulo": "Actividad 8 · Movimiento secuencial",
+        "inicio_s": 38.083333333333336,
+        "fin_s": 51.666666666666664
+      },
+      {
+        "id": "13_ensenanza_repeticion",
+        "titulo": "Actividad 13 · Enseñanza y repetición",
+        "inicio_s": 51.666666666666664,
+        "fin_s": 74.25
+      },
+      {
+        "id": "14_trazado_triangulo",
+        "titulo": "Actividad 14 · Trazado del triángulo",
+        "inicio_s": 74.25,
+        "fin_s": 86.83333333333333
+      },
+      {
+        "id": "15_coreografia_pedro",
+        "titulo": "Actividad 15 · Coreografía con Pedro",
+        "inicio_s": 86.83333333333333,
+        "fin_s": 139.45833333333334
+      }
+    ],
+    "coreografia": {
+      "inicio_audio_confirmado_s": 87.227,
+      "fin_fragmento_en_video_s": 138.107,
+      "desfase_audio_exportado_ms": -0.4,
+      "correlacion_audio": 0.995
+    }
   }
 }

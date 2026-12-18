@@ -20,7 +20,7 @@
 | Leonardo Acevedo Monroy | leacevedo@unal.edu.co | [@LeonardoA29](https://github.com/LeonardoA29) |
 | Jose Manuel Rodríguez Sandoval | josrodriguezsa@unal.edu.co | [@Chemarod1406](https://github.com/Chemarod1406) |
 
-**Fecha de entrega** · [Completar según Moodle]
+**Fecha de entrega** · [18 - Dic - 26]
 
 > Informe de resultados sin hardware. Los enlaces apuntan a las gráficas, datos, programas y grabaciones de RViz. Cada integrante puede revisar su borrador de conclusiones.
 
@@ -72,11 +72,11 @@ En el controlador base, el estado publicado en modo sin hardware se obtiene de l
 
 **Arquitectura** · Los programas de prueba mandan un `sensor_msgs/msg/JointState` en radianes a `/pincher/command`. El controlador AX-12A virtual convierte ángulos a ticks y publica el estado en `/joint_states`. El nodo `robot_state_publisher` combina ese estado con el URDF y publica `/tf` y `/tf_static`. RViz visualiza esas transformaciones. Las tablas del informe usan grados y milímetros.
 
-**Evidencia de la práctica** · [Registro ROS 2 y TF](resultados/pruebas_ros.json), [análisis de geometría y trayectorias](resultados/analisis_offline.json) y [grabaciones en RViz](#videos).
+
 
 | Componente | Archivo o enlace relativo | Responsabilidad |
 |---|---|---|
-| Lanzamiento ROS 2 | `lab05_cli.launch.py` | Lanzamiento del controlador, modelo y RViz |
+| Lanzamiento ROS 2 |`run_sim.sh` y `lab05_cli.launch.py` | Lanzamiento del controlador, modelo y RViz |
 | Control articular y validación | `control_servo.py` y [pruebas_ros.py](src/pruebas_ros.py) | Consignas, estados y validación previa al envío |
 | Cinemática y trayectorias | `kinematics.py` y [analisis_offline.py](src/analisis_offline.py) | FK, IK, interpolación y figuras del informe |
 | Enseñanza y coreografía | `choreography.py`, [pruebas_ros.py](src/pruebas_ros.py) y [poses_simuladas.yaml](resultados/poses_simuladas.yaml) | Captura, persistencia y reproducción |
@@ -103,31 +103,6 @@ Vista superior acotada a partir de `kit.xacro`. La placa gira 90° en el modelo,
 
 ![Plano de planta del modelo Bioloid con KIT](Img/plano_planta.png)
 
-### Ejecución del código
-
-En dos terminales con el entorno de ROS 2 Lyrical y los paquetes de la práctica cargados, inicia el controlador en modo virtual. Las corridas de medición usaron `start_rviz:=false`. Para visualizarlas en RViz, usa el siguiente lanzamiento.
-
-```bash
-# Terminal A
-ros2 launch lab05_code lab05_cli.launch.py use_hardware:=false start_rviz:=true
-```
-
-```bash
-# Terminal B
-ros2 param get /pincher_controller use_hardware
-ros2 topic echo /joint_states --once
-```
-
-Antes de publicar consignas, comprueba que `use_hardware` sea `false`. Los scripts adjuntos se ejecutan desde la carpeta de trabajo que contiene las mallas y los YAML de entrada. Usa una carpeta de salida de prueba para conservar las evidencias del informe.
-
-```bash
-INFORME="/ruta/al/Laboratorio05"
-SALIDA="$(mktemp -d)"
-python3 "$INFORME/src/pruebas_ros.py" "$SALIDA/resultados"
-python3 "$INFORME/src/analisis_offline.py" "$SALIDA"
-```
-
----
 
 ## 1. Preparación del robot
 
@@ -207,7 +182,7 @@ Se ejecutó `ros2 run lab05_code calibration --motor-model ax12a` con estados de
 | Muñeca | 0,117 | 0,000 | 512 |
 | Pinza | 0,088 | 0,000 | 512 |
 
-El perfil convierte un tick en aproximadamente 0,293°. Los errores de esta corrida quedaron dentro de medio tick y la herramienta mantuvo el cero en 512 para las cinco juntas. La corrida se hizo con el perfil AX-12A cargado en el controlador virtual y sin sesgo inyectado.
+El perfil convierte un tick en aproximadamente 0,293°. Los errores de esta corrida quedaron dentro de medio tick y la herramienta mantuvo el cero en 512 para las cinco juntas. La corrida se hizo con el perfil AX-12A predeterminado del repositorio y sin sesgo inyectado.
 
 [Datos completos](resultados/calibracion_resultados.yaml) · [Base](Img/calibracion_waist.png) · [Hombro](Img/calibracion_shoulder.png) · [Codo](Img/calibracion_elbow.png) · [Muñeca](Img/calibracion_wrist.png) · [Pinza](Img/calibracion_gripper.png)
 
@@ -394,7 +369,6 @@ La secuencia dura **50,88 s** de movimiento. Se comprobó el rango para las **1.
 
 ## Videos
 
-Los seis MP4 se grabaron en RViz sin hardware e incluyen al comienzo la [introducción oficial de LabSIR](https://drive.google.com/file/d/1wSxw7m7n5hXOtkc8C0H0lLAxTx3BqQSe/view?usp=sharing). Las duraciones incluyen la introducción. El audio del MP3 proporcionado se usa en el video de la coreografía.
 
 | Actividad | Evidencia | Duración total (s) | Enlace |
 |---|---|---:|---|
@@ -418,7 +392,7 @@ El triángulo se resolvió en sus 76 puntos con un error máximo de reconstrucci
 ## Referencias
 
 - LabSIR, *Laboratorio No. 05 · Phantom X Pincher X100, ROS 2 Lyrical Luth y RViz*. Enunciado del curso de Robótica 2026-II.
+- [Repositorio base Lab5](https://github.com/ArielDcg/Lab5). Revisión usada: `fb3ac7c`.
 - [Modelo y control del Phantom X Pincher en ROS 2 Lyrical](https://github.com/labsir-un/Robotica_2026-II_PhantomX_Pincher_X100_ROS2_Lyrical).
 - [Modelos tridimensionales del KIT](https://github.com/labsir-un/3DModels_KIT_Phantom_Pincher_X100).
-
 
