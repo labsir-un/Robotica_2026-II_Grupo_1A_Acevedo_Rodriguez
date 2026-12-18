@@ -378,6 +378,7 @@ La secuencia dura **50,88 s** de movimiento. Se comprobó el rango para las **1.
 | 13 | Ocho poses, reproducción y parada | 29,50 | [Ver MP4](Videos/13_ensenanza_repeticion.mp4) |
 | 14 | Trazado del triángulo en RViz | 19,50 | [Ver MP4](Videos/14_trazado_triangulo.mp4) |
 | 15 | Coreografía sincronizada con Pedro | 59,54 | [Ver MP4](Videos/15_coreografia_pedro.mp4) |
+|  | Video Canal de LabSir |  | [Ver Video](https://youtu.be/EC_aeRw4TxI) |
 
 ## Conclusiones individuales
 
