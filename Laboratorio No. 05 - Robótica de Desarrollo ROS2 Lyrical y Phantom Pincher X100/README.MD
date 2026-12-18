@@ -371,7 +371,7 @@ La secuencia dura **50,88 s** de movimiento. Se comprobó el rango para las **1.
 
 
 | Actividad | Evidencia | Enlace |
-|---|---|---:|---|
+|---|---|---|
 | 4 | Movimiento individual de las cinco articulaciones  | [Ver MP4](Videos/04_movimiento_individual.mp4) |
 | 7 | Cinco configuraciones simultáneas | [Ver MP4](Videos/07_movimiento_simultaneo.mp4) |
 | 8 | Movimiento secuencial hasta C2  | [Ver MP4](Videos/08_movimiento_secuencial.mp4) |
